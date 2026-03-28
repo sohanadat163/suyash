@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Container */
+.container {
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Button */
+.btn {
+    padding: 12px 25px;
+    font-size: 18px;
+    background: white;
+    color: #764ba2;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ddd;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Welcome</h1>
+    <p>Explore My Personal Portfolio</p>
+
+    <!-- Button -->
+    <button class="btn" onclick="goToPortfolio()">Enter</button>
+</div>
+
+<script>
+function goToPortfolio() {
+    window.location.href = "file:///C:/Users/Admin/Desktop/suyashshingare2.html#skills"; // your main portfolio page
+}
+</script>
+
+</body>
+</html>
